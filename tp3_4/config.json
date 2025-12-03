@@ -1,0 +1,12 @@
+{
+  "preprocessor": "text_cleaner",
+  "vectorizer": "tfidf",
+  "model": "logistic",
+  "metric": "f1",
+  
+  "_comment": "Options disponibles:",
+  "_preprocessors": ["text_cleaner", "normalizer", "none"],
+  "_vectorizers": ["count", "tfidf"],
+  "_models": ["logistic", "naive_bayes"],
+  "_metrics": ["accuracy", "f1", "precision", "recall"]
+}
